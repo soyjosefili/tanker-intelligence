@@ -30,7 +30,7 @@ def get_ticker_metrics(symbol):
             "week_pct": week_pct,
             "month_pct": month_pct,
             "pe": f"{pe:.2f}x" if isinstance(pe, (int, float)) else None,
-            "div": f"{div_yield * 100:.2f}%" if isinstance(div_yield, (int, float)) else None
+            "div": f"{div_yield:.2f}%" if isinstance(div_yield, (int, float)) else None
         }
     except Exception as e:
         print(f"Error fetching {symbol}: {e}")
