@@ -1,11 +1,11 @@
 {
-  "lastUpdated": "2026-12-12 22:32 (北京时间)",
+  "lastUpdated": "2026-12-13 20:59 (北京时间)",
   "kpis": [
     {
       "id": "brent",
       "title": "布伦特原油 (Brent)",
-      "value": "$84.77",
-      "sub": "-6.00% (日内)",
+      "value": "$83.04",
+      "sub": "-7.92% (日内)",
       "subColor": "text-rose-400",
       "note": "地缘博弈与宏观扰动",
       "highlight": false
