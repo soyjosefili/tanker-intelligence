@@ -1,20 +1,20 @@
 {
-  "lastUpdated": "2026-12-19 12:48 (北京时间)",
+  "lastUpdated": "2026-12-20 12:38 (北京时间)",
   "kpis": [
     {
       "id": "brent",
       "title": "布伦特原油 (Brent)",
-      "value": "$88.23",
-      "sub": "-1.59% (日内)",
-      "subColor": "text-rose-400",
+      "value": "$90.02",
+      "sub": "+0.40% (日内)",
+      "subColor": "text-emerald-400",
       "note": "地缘博弈与宏观扰动",
       "highlight": false
     },
     {
       "id": "wti",
       "title": "WTI 原油",
-      "value": "$81.05",
-      "sub": "-0.56% (日内)",
+      "value": "$81.25",
+      "sub": "-0.32% (日内)",
       "subColor": "text-rose-400",
       "note": "跨大西洋买盘韧性",
       "highlight": false
@@ -176,7 +176,7 @@
       "monthChange": "+11.34%",
       "marketCap": "$33.02 亿美元",
       "priceChange": "$22.34 USD (+6.43% 日内)",
-      "pe": "5.15x",
+      "pe": "4.84x",
       "dividend": "27.63%",
       "fleet": "纯粹聚焦超大型油轮 (VLCC) 资产，拥有 24 艘高品质 VLCC（全为 300,000 DWT 级别），100% 配备脱硫塔(Scrubber)，平均船龄约 9.5 年，全部符合最新 IMO EEXI/CII 环保合规认证。",
       "strategy": "独特的平衡租船组合（约 75% 暴露于即期现货市场，25% 锁定中长期期租带利润分成机制），既锁定了下行周期的本金安全性，又完整保留了超级周期的向上爆发力。公司拥有严格的资本纪律，承诺将 100% 的普通季度净利润全部作为现金分红返还股东。",
