@@ -1,20 +1,20 @@
 {
-  "lastUpdated": "2026-12-26 13:30 (北京时间)",
+  "lastUpdated": "2026-12-27 13:20 (北京时间)",
   "kpis": [
     {
       "id": "brent",
       "title": "布伦特原油 (Brent)",
-      "value": "$90.80",
-      "sub": "+0.17% (日内)",
-      "subColor": "text-emerald-400",
+      "value": "$87.94",
+      "sub": "-2.99% (日内)",
+      "subColor": "text-rose-400",
       "note": "地缘博弈与宏观扰动",
       "highlight": false
     },
     {
       "id": "wti",
       "title": "WTI 原油",
-      "value": "$80.93",
-      "sub": "-0.44% (日内)",
+      "value": "$80.63",
+      "sub": "-0.81% (日内)",
       "subColor": "text-rose-400",
       "note": "跨大西洋买盘韧性",
       "highlight": false
@@ -199,7 +199,7 @@
       "monthChange": "+11.90%",
       "marketCap": "$49.37 亿美元",
       "priceChange": "$109.31 USD (+0.44% 日内)",
-      "pe": "4.93x",
+      "pe": "5.18x",
       "dividend": "11.32%",
       "fleet": "船队结构高度均衡多元，旗下控制 77 艘油轮（包含 13 艘 VLCC、13 艘 Suezmax、4 艘 Aframax/LR2、以及 47 艘 MR 和 Handy 成品油轮），总运力超过 900 万 DWT，兼具原油跨洋与成品油区域配送能力。",
       "strategy": "多元化风险分散模型。原油船与成品油船动态互补，抵御单一子行业的周期波动；积极执行定期回购股票与常规+特殊现金股息返还机制。平均单船日综合保本点约 $17,000/天，具备跨周期极强盈利韧性。",
